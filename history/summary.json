@@ -5,13 +5,13 @@
     "icon": "https://icons.duckduckgo.com/ip3/muysc.ohelit.co.ico",
     "slug": "muysc",
     "status": "down",
-    "uptime": "98.93%",
-    "uptimeDay": "99.93%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "95.93%",
+    "uptime": "98.92%",
+    "uptimeDay": "92.19%",
+    "uptimeWeek": "98.88%",
+    "uptimeMonth": "99.74%",
+    "uptimeYear": "95.91%",
     "time": 401,
-    "timeDay": 322,
+    "timeDay": 82,
     "timeWeek": 354,
     "timeMonth": 407,
     "timeYear": 486,
@@ -52,7 +52,7 @@
       "2026-10-17": 55,
       "2026-10-16": 10,
       "2026-10-28": 266,
-      "2026-11-29": 1
+      "2026-11-29": 112
     }
   },
   {
@@ -62,12 +62,12 @@
     "slug": "reportes",
     "status": "down",
     "uptime": "98.63%",
-    "uptimeDay": "99.95%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.38%",
+    "uptimeDay": "92.20%",
+    "uptimeWeek": "98.89%",
+    "uptimeMonth": "99.74%",
+    "uptimeYear": "99.36%",
     "time": 655,
-    "timeDay": 524,
+    "timeDay": 75,
     "timeWeek": 605,
     "timeMonth": 669,
     "timeYear": 809,
@@ -93,7 +93,7 @@
       "2026-10-17": 55,
       "2026-10-16": 10,
       "2026-10-28": 265,
-      "2026-11-29": 1
+      "2026-11-29": 112
     }
   },
   {
@@ -102,13 +102,13 @@
     "icon": "https://icons.duckduckgo.com/ip3/auth.ohelit.co.ico",
     "slug": "auth",
     "status": "down",
-    "uptime": "86.73%",
-    "uptimeDay": "99.96%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.68%",
+    "uptime": "86.72%",
+    "uptimeDay": "92.22%",
+    "uptimeWeek": "98.89%",
+    "uptimeMonth": "99.74%",
+    "uptimeYear": "99.66%",
     "time": 843,
-    "timeDay": 682,
+    "timeDay": 63,
     "timeWeek": 953,
     "timeMonth": 1030,
     "timeYear": 1008,
@@ -127,7 +127,7 @@
       "2026-10-17": 55,
       "2026-10-16": 10,
       "2026-10-28": 265,
-      "2026-11-29": 1
+      "2026-11-29": 112
     }
   },
   {
@@ -147,7 +147,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-11-29": 205,
+      "2026-11-29": 317,
       "2026-11-28": 1440,
       "2026-11-27": 1440,
       "2026-11-26": 1440,
