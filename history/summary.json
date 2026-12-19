@@ -4,16 +4,16 @@
     "url": "https://muysc.ohelit.co",
     "icon": "https://icons.duckduckgo.com/ip3/muysc.ohelit.co.ico",
     "slug": "muysc",
-    "status": "down",
+    "status": "up",
     "uptime": "98.92%",
-    "uptimeDay": "99.94%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "99.07%",
-    "uptimeYear": "95.86%",
-    "time": 408,
-    "timeDay": 298,
-    "timeWeek": 447,
-    "timeMonth": 432,
+    "uptimeDay": "96.33%",
+    "uptimeWeek": "99.48%",
+    "uptimeMonth": "98.95%",
+    "uptimeYear": "95.85%",
+    "time": 409,
+    "timeDay": 335,
+    "timeWeek": 443,
+    "timeMonth": 431,
     "timeYear": 498,
     "dailyMinutesDown": {
       "2026-01-14": 53,
@@ -53,7 +53,7 @@
       "2026-10-16": 10,
       "2026-10-28": 266,
       "2026-11-29": 407,
-      "2026-12-19": 1
+      "2026-12-19": 53
     }
   },
   {
@@ -61,17 +61,17 @@
     "url": "https://repository.ohelit.co/jasperserver/login.html",
     "icon": "https://icons.duckduckgo.com/ip3/repository.ohelit.co.ico",
     "slug": "reportes",
-    "status": "down",
+    "status": "up",
     "uptime": "98.63%",
-    "uptimeDay": "99.95%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "99.07%",
-    "uptimeYear": "99.31%",
+    "uptimeDay": "96.34%",
+    "uptimeWeek": "99.48%",
+    "uptimeMonth": "98.95%",
+    "uptimeYear": "99.30%",
     "time": 667,
-    "timeDay": 465,
-    "timeWeek": 745,
-    "timeMonth": 711,
-    "timeYear": 832,
+    "timeDay": 495,
+    "timeWeek": 724,
+    "timeMonth": 706,
+    "timeYear": 831,
     "dailyMinutesDown": {
       "2026-01-14": 99,
       "2026-01-27": 34,
@@ -95,7 +95,7 @@
       "2026-10-16": 10,
       "2026-10-28": 265,
       "2026-11-29": 407,
-      "2026-12-19": 1
+      "2026-12-19": 53
     }
   },
   {
@@ -103,17 +103,17 @@
     "url": "https://auth.ohelit.co/auth/",
     "icon": "https://icons.duckduckgo.com/ip3/auth.ohelit.co.ico",
     "slug": "auth",
-    "status": "down",
+    "status": "up",
     "uptime": "86.86%",
-    "uptimeDay": "99.96%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "99.07%",
-    "uptimeYear": "99.60%",
-    "time": 879,
-    "timeDay": 637,
-    "timeWeek": 1109,
+    "uptimeDay": "96.35%",
+    "uptimeWeek": "99.48%",
+    "uptimeMonth": "98.95%",
+    "uptimeYear": "99.59%",
+    "time": 880,
+    "timeDay": 806,
+    "timeWeek": 1113,
     "timeMonth": 1128,
-    "timeYear": 1061,
+    "timeYear": 1062,
     "dailyMinutesDown": {
       "2026-01-27": 34,
       "2026-03-25": 314,
@@ -130,7 +130,7 @@
       "2026-10-16": 10,
       "2026-10-28": 265,
       "2026-11-29": 406,
-      "2026-12-19": 1
+      "2026-12-19": 53
     }
   },
   {
@@ -150,7 +150,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-19": 57,
+      "2026-12-19": 109,
       "2026-12-18": 1440,
       "2026-12-17": 1440,
       "2026-12-16": 1440,
