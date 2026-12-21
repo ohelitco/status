@@ -10,10 +10,10 @@
     "uptimeWeek": "99.48%",
     "uptimeMonth": "98.95%",
     "uptimeYear": "95.85%",
-    "time": 409,
-    "timeDay": 543,
-    "timeWeek": 444,
-    "timeMonth": 431,
+    "time": 410,
+    "timeDay": 448,
+    "timeWeek": 458,
+    "timeMonth": 435,
     "timeYear": 499,
     "dailyMinutesDown": {
       "2026-01-14": 53,
@@ -67,10 +67,10 @@
     "uptimeWeek": "99.48%",
     "uptimeMonth": "98.95%",
     "uptimeYear": "99.30%",
-    "time": 668,
-    "timeDay": 883,
-    "timeWeek": 720,
-    "timeMonth": 708,
+    "time": 669,
+    "timeDay": 817,
+    "timeWeek": 746,
+    "timeMonth": 718,
     "timeYear": 833,
     "dailyMinutesDown": {
       "2026-01-14": 99,
@@ -109,11 +109,11 @@
     "uptimeWeek": "99.48%",
     "uptimeMonth": "98.95%",
     "uptimeYear": "99.59%",
-    "time": 882,
-    "timeDay": 1275,
-    "timeWeek": 1118,
-    "timeMonth": 1136,
-    "timeYear": 1064,
+    "time": 884,
+    "timeDay": 1039,
+    "timeWeek": 1134,
+    "timeMonth": 1141,
+    "timeYear": 1066,
     "dailyMinutesDown": {
       "2026-01-27": 34,
       "2026-03-25": 314,
@@ -139,7 +139,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/class.ohelit.co.ico",
     "slug": "class",
     "status": "down",
-    "uptime": "26.57%",
+    "uptime": "26.55%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -150,7 +150,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-20": 205,
+      "2026-12-21": 225,
+      "2026-12-20": 1440,
       "2026-12-19": 1440,
       "2026-12-18": 1440,
       "2026-12-17": 1440,
@@ -513,8 +514,7 @@
       "2025-12-25": 1440,
       "2025-12-24": 1440,
       "2025-12-23": 1440,
-      "2025-12-22": 1440,
-      "2025-12-21": 1440
+      "2025-12-22": 1440
     }
   }
 ]
