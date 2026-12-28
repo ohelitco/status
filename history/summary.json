@@ -11,10 +11,10 @@
     "uptimeMonth": "98.95%",
     "uptimeYear": "95.85%",
     "time": 411,
-    "timeDay": 308,
-    "timeWeek": 381,
-    "timeMonth": 430,
-    "timeYear": 502,
+    "timeDay": 516,
+    "timeWeek": 391,
+    "timeMonth": 432,
+    "timeYear": 503,
     "dailyMinutesDown": {
       "2026-01-14": 53,
       "2026-01-27": 34,
@@ -67,11 +67,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "98.95%",
     "uptimeYear": "99.30%",
-    "time": 672,
-    "timeDay": 472,
-    "timeWeek": 627,
-    "timeMonth": 704,
-    "timeYear": 838,
+    "time": 673,
+    "timeDay": 883,
+    "timeWeek": 636,
+    "timeMonth": 705,
+    "timeYear": 839,
     "dailyMinutesDown": {
       "2026-01-14": 99,
       "2026-01-27": 34,
@@ -109,11 +109,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "98.95%",
     "uptimeYear": "99.59%",
-    "time": 893,
-    "timeDay": 894,
-    "timeWeek": 1029,
-    "timeMonth": 1130,
-    "timeYear": 1079,
+    "time": 895,
+    "timeDay": 1207,
+    "timeWeek": 1053,
+    "timeMonth": 1134,
+    "timeYear": 1081,
     "dailyMinutesDown": {
       "2026-01-27": 34,
       "2026-03-25": 314,
@@ -139,7 +139,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/class.ohelit.co.ico",
     "slug": "class",
     "status": "down",
-    "uptime": "26.46%",
+    "uptime": "26.45%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -150,7 +150,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-27": 240,
+      "2026-12-28": 270,
+      "2026-12-27": 1440,
       "2026-12-26": 1440,
       "2026-12-25": 1440,
       "2026-12-24": 1440,
@@ -513,8 +514,7 @@
       "2026-01-01": 1440,
       "2025-12-31": 1440,
       "2025-12-30": 1440,
-      "2025-12-29": 1440,
-      "2025-12-28": 1440
+      "2025-12-29": 1440
     }
   }
 ]
